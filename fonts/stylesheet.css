@@ -1,0 +1,80 @@
+@font-face {
+    font-family: 'Recoleta Alt';
+    src: url('RecoletaAltMedium.otf');
+    src: url('RecoletaAltMedium.woff2') format('woff2'),
+        url('RecoletaAltMedium.woff'),
+        url('RecoletaAltMedium.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Recoleta Alt';
+    src: url('RecoletaAltBold.otf');
+    src: url('RecoletaAltBold.woff2') format('woff2'),
+        url('RecoletaAltBold.woff'),
+        url('RecoletaAltBold.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Recoleta';
+    src: url('Recoleta-SemiBold.eot');
+    src: url('Recoleta-SemiBold.woff2') format('woff2'),
+        url('Recoleta-SemiBold.woff') format('woff'),
+        url('Recoleta-SemiBold.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Recoleta';
+    src: url('Recoleta-Regular.eot');
+    src: local('Recoleta Regular'), local('Recoleta-Regular'),
+        url('Recoleta-Regular.woff2') format('woff2'),
+        url('Recoleta-Regular.woff') format('woff'),
+        url('Recoleta-Regular.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+}
+
+
+@font-face {
+    font-family: 'Recoleta';
+    src: url('Recoleta-Medium.eot');
+    src: local('Recoleta Medium'), local('Recoleta-Light'),
+        url('Recoleta-Medium.woff2') format('woff2'),
+        url('Recoleta-Medium.woff') format('woff'),
+        url('Recoleta-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Recoleta';
+    src: url('Recoleta-Light.eot');
+    src: local('Recoleta Light'), local('Recoleta-Light'),
+        url('Recoleta-Light.woff2') format('woff2'),
+        url('Recoleta-Light.woff') format('woff'),
+        url('Recoleta-Light.ttf') format('truetype');
+    font-weight: 300;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'HarmoniaSans';
+    src: url('Harmonia-Sans-W01-Regular.otf');
+    src: url('Harmonia-Sans-W01-Regular.woff2') format('woff2'),
+        url('Harmonia-Sans-W01-Regular.woff') format('woff'),
+        url('Harmonia-Sans-W01-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'HarmoniaSans';
+    src: url('Harmonia-Sans-W01-Bold.otf');
+    src: url('Harmonia-Sans-W01-Bold.woff2') format('woff2'),
+        url('Harmonia-Sans-W01-Bold.woff') format('woff'),
+        url('Harmonia-Sans-W01-Bold.ttf') format('truetype');
+    font-weight:bold;
+    font-style: normal;
+}
